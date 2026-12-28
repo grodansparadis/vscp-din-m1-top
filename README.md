@@ -1,4 +1,7 @@
 # vscp-din-m1-base-board
+
+**Documentation:** <https://docs.vscp.org/>
+
 Base board for VSCP DIN M1 modules
 
 **Note!** This is still a prototype.
